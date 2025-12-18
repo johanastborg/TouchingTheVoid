@@ -1,0 +1,17 @@
+# Gradle
+.gradle/
+build/
+app/build/
+
+# Local configuration file (sdk.dir is not checked in)
+local.properties
+
+# Android Studio/IntelliJ
+.idea/
+*.iml
+*.ids
+.DS_Store
+
+# Node modules
+node_modules/
+functions/node_modules/
